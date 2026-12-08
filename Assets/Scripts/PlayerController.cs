@@ -13,17 +13,18 @@ public class PlayerController : MonoBehaviour
     private Rigidbody2D rb;
     private float horizontal;
     private bool isGrounded;
+    public bool IsGrounded => isGrounded;
     private Vector3 startPosition;
-    private int totalCoins;
+    private int totalKenangan;
     private GUIStyle scoreStyle;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         startPosition = transform.position;
-        totalCoins = GameObject.FindGameObjectsWithTag("Coin").Length;
+        totalKenangan = GameObject.FindGameObjectsWithTag("Kenangan").Length;
 
-        Debug.Log("Game dimulai. Jumlah koin: " + totalCoins);
+        Debug.Log("Game dimulai. Jumlah kenangan: " + totalKenangan);
     }
 
     void Update()
@@ -89,18 +90,18 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Pengumpulan koin (Tag: Coin, Is Trigger)
+    // Pengumpulan kenangan (Tag: Kenangan, Is Trigger)
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Coin"))
+        if (other.CompareTag("Kenangan"))
         {
             score++;
             Destroy(other.gameObject);
             Debug.Log("Skor: " + score);
 
-            if (score >= totalCoins)
+            if (score >= totalKenangan)
             {
-                Debug.Log("Selamat! Semua koin sudah terkumpul.");
+                Debug.Log("Selamat! Semua kenangan sudah terkumpul.");
             }
         }
     }

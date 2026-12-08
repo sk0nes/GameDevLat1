@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: b3af9f6436a67991697353dfdd30efd0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5065437295880543930
+    second: FotoKeluarga_0
+  - first:
+      213: -5158413249293015886
+    second: FotoKeluarga_1
+  - first:
+      213: 7184565581845320884
+    second: FotoKeluarga_2
+  - first:
+      213: -6171187065546676133
+    second: FotoKeluarga_3
+  - first:
+      213: -570812525459675928
+    second: FotoKeluarga_4
+  - first:
+      213: -1679309765709876930
+    second: FotoKeluarga_5
+  - first:
+      213: -5982467110445275172
+    second: FotoKeluarga_6
+  - first:
+      213: 2806800193642393148
+    second: FotoKeluarga_7
+  - first:
+      213: -1696891851645047915
+    second: FotoKeluarga_8
+  - first:
+      213: -2950750230026847322
+    second: FotoKeluarga_9
+  - first:
+      213: 5939375027025388033
+    second: FotoKeluarga_10
+  - first:
+      213: -1020423083232112182
+    second: FotoKeluarga_11
+  - first:
+      213: 4057533074443807510
+    second: FotoKeluarga_12
+  - first:
+      213: -393650897127989149
+    second: FotoKeluarga_13
+  - first:
+      213: -8997992862891977134
+    second: FotoKeluarga_14
+  - first:
+      213: -1794716435929648893
+    second: FotoKeluarga_15
+  - first:
+      213: -6318999743506434203
+    second: FotoKeluarga_16
+  - first:
+      213: 2940836523639768052
+    second: FotoKeluarga_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1254
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FotoKeluarga_0
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1176
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe99fcf16c0c4640800000000000000
+      internalID: 5065437295880543930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_1
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1223
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4a83fea72a968b0800000000000000
+      internalID: -5158413249293015886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_2
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1239
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4536bc454b4b360800000000000000
+      internalID: 7184565581845320884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_3
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1152
+        width: 160
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58ea9b6f0a8b5aa0800000000000000
+      internalID: -6171187065546676133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_4
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1217
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4e1aa48011418f0800000000000000
+      internalID: -570812525459675928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_5
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1197
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31b40b5aa4e1b8e0800000000000000
+      internalID: -1679309765709876930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_6
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1167
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7a3790cd10afca0800000000000000
+      internalID: -5982467110445275172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_7
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e6d81b7e1c3f620800000000000000
+      internalID: 2806800193642393148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1207
+        height: 1149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b2178f9dd6378e0800000000000000
+      internalID: -1696891851645047915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_9
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1140
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abf85eac44dc07d0800000000000000
+      internalID: -2950750230026847322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_10
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1105
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102aca17e16ec6250800000000000000
+      internalID: 5939375027025388033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 578
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1575bbc9ab6d1f0800000000000000
+      internalID: -1020423083232112182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_12
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 95
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b2f9e55d04f4830800000000000000
+      internalID: 4057533074443807510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_13
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 69
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3602c2f3898798af0800000000000000
+      internalID: -393650897127989149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 63
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256d2d32a25b02380800000000000000
+      internalID: -8997992862891977134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_15
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 19
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301bbdb09e2e717e0800000000000000
+      internalID: -1794716435929648893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_16
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 37
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567b38876376e48a0800000000000000
+      internalID: -6318999743506434203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FotoKeluarga_17
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 7
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f30b0eac33ffc820800000000000000
+      internalID: 2940836523639768052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FotoKeluarga_0: 5065437295880543930
+      FotoKeluarga_1: -5158413249293015886
+      FotoKeluarga_10: 5939375027025388033
+      FotoKeluarga_11: -1020423083232112182
+      FotoKeluarga_12: 4057533074443807510
+      FotoKeluarga_13: -393650897127989149
+      FotoKeluarga_14: -8997992862891977134
+      FotoKeluarga_15: -1794716435929648893
+      FotoKeluarga_16: -6318999743506434203
+      FotoKeluarga_17: 2940836523639768052
+      FotoKeluarga_2: 7184565581845320884
+      FotoKeluarga_3: -6171187065546676133
+      FotoKeluarga_4: -570812525459675928
+      FotoKeluarga_5: -1679309765709876930
+      FotoKeluarga_6: -5982467110445275172
+      FotoKeluarga_7: 2806800193642393148
+      FotoKeluarga_8: -1696891851645047915
+      FotoKeluarga_9: -2950750230026847322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7365000133481337453}
   - component: {fileID: 923854427504718546}
   m_Layer: 0
-  m_Name: Coin
+  m_Name: Kenangan
   m_TagString: Coin
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
